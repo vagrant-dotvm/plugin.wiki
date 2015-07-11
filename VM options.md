@@ -18,3 +18,6 @@ machines:
     post_up_message: "hello!"
     autostart: true
 ```
+
+Please refer to [Vagrant documentation](https://docs.vagrantup.com/v2/vagrantfile/machine_settings.html) to see meaning and possible values
+of above options.
