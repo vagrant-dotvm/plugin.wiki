@@ -10,6 +10,8 @@ provision:
     path: "%project.host%/bootstrap.sh"
     args:
       - "%project.guest%"
+  - type: shell
+    inline: "echo hello world"
   - type: puppet
     manifests_path: "%project.host%"
     manifest_file: "default.pp"
