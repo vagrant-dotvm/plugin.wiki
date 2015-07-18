@@ -1,16 +1,16 @@
-|Vagrant|DotVm|
-|-------|:---:|
-|guest|:white_check_mark:|
-|guest_ip|:white_check_mark:|
-|host|:white_check_mark:|
-|host_ip|:white_check_mark:|
-|protocol|:white_check_mark:|
-|auto_correct|:white_check_mark:|
-|type|:white_check_mark:|
-|ip|:white_check_mark:|
-|netmask|:white_check_mark: you can use `mask` or `netmask`|
-|auto_config|:white_check_mark:|
-|bridge|:white_check_mark:|
+|Vagrant|DotVm|Remarks|
+|-------|:---:|-------|
+|guest|:white_check_mark:||
+|guest_ip|:white_check_mark:||
+|host|:white_check_mark:||
+|host_ip|:white_check_mark:||
+|protocol|:white_check_mark:||
+|auto_correct|:white_check_mark:||
+|type|:white_check_mark:||
+|ip|:white_check_mark:||
+|netmask|:white_check_mark:|you can use `mask` or `netmask`|
+|auto_config|:white_check_mark:||
+|bridge|:white_check_mark:||
 
 Network identifier is passed by parameter `net`.
 
