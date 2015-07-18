@@ -17,7 +17,7 @@
 |guest|:white_check_mark:||
 |hostname|:white_check_mark:|under `name` option|
 |post_up_message|:white_check_mark:||
-|usable_port_range|:x:||
+|usable_port_range|:white_check_mark:|||
 
 Example:
 ```yaml
