@@ -1,8 +1,8 @@
-# Private networking
+## Private networking
 To configure private networking you need to use `private_network` net.
 You can also use shorter alias `private` to do the same.
 
-## Static IP
+### Static IP
 
 Example:
 ```yaml
@@ -16,7 +16,7 @@ machines:
         interface: "intnet0"
 ```
 
-## DHCP
+### DHCP
 
 Example:
 ```yaml
@@ -28,12 +28,12 @@ machines:
         interface: "intnet0"
 ```
 
-# Public networking
+## Public networking
 To configure public networking you need to use `public_network`.
 You can also use shorter aliases `public` or `bridged` to do the same.
 You need also to specify network interface it will be bridged to.
 
-## Static IP
+### Static IP
 
 Example:
 ```yaml
@@ -47,7 +47,7 @@ machines:
         bridge: "en0: Wi-Fi (AirPort)"
 ```
 
-## DHCP
+### DHCP
 
 Example:
 ```yaml
@@ -59,7 +59,7 @@ machines:
         bridge: "en0: Wi-Fi (AirPort)"
 ```
 
-# Port forwarding
+## Port forwarding
 To forward port from host to guest machine you need to use `forwarded_port` net.
 You can also use alias `port` to do the same.
 
