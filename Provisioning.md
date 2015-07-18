@@ -12,30 +12,30 @@
 |inline|:white_check_mark:|
 |path|:white_check_mark:|
 |args|:white_check_mark:|
-|binary|:x:|
+|binary|:white_check_mark:|
 |privileged|:white_check_mark:|
-|upload_path|:x:|
-|keep_color|:x:|
-|name|:x:|
-|powershell_args|:x:|
+|upload_path|:white_check_mark:|
+|keep_color|:white_check_mark:|
+|name|:white_check_mark:|
+|powershell_args|:white_check_mark:|
 
 ## Puppet provision
 
 |Vagrant|DotVm|
 |-------|:---:|
 |binary_path|:white_check_mark:|
-|facter|:x:|
+|facter|:white_check_mark:|
 |hiera_config_path|:white_check_mark:|
 |manifest_file|:white_check_mark:|
 |manifests_path|:white_check_mark:|
 |module_path|:white_check_mark:|
 |environment|:white_check_mark:|
 |environment_path|:white_check_mark:|
-|options|:x:|
-|synced_folder_type|:x:|
-|synced_folder_args|:x:|
-|temp_dir|:x:|
-|working_directory|:x:|
+|options|:white_check_mark:|
+|synced_folder_type|:white_check_mark:|
+|synced_folder_args|:white_check_mark:|
+|temp_dir|:white_check_mark:|
+|working_directory|:white_check_mark:|
 
 At the moment `file`, `shell` and `puppet` provisioning are supported.
 

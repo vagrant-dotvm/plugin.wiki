@@ -2,22 +2,22 @@
 |-------|:---:|
 |create|:white_check_mark:|
 |disabled|:white_check_mark:|
-|group|:x:|
-|mount_options|:x:|
-|owner|:x:|
+|group|:white_check_mark:|
+|mount_options|:white_check_mark:|
+|owner|:white_check_mark:|
 |type|:white_check_mark:|
-|nfs_export|:x:|
-|nfs_udp|:x:|
-|nfs_version|:x:|
-|rsync__args|:x:|
-|rsync__auto|:x:|
-|rsync__chown|:x:|
-|rsync__exclude|:x:|
-|rsync__rsync_path|:x:|
-|rsync__verbose|:x:|
-|smb_host|:x:|
-|smb_password|:x:|
-|smb_username|:x:|
+|nfs_export|:white_check_mark:|
+|nfs_udp|:white_check_mark:|
+|nfs_version|:white_check_mark:|
+|rsync__args|:white_check_mark:|
+|rsync__auto|:white_check_mark:|
+|rsync__chown|:white_check_mark:|
+|rsync__exclude|:white_check_mark:|
+|rsync__rsync_path|:white_check_mark:|
+|rsync__verbose|:white_check_mark:|
+|smb_host|:white_check_mark:|
+|smb_password|:white_check_mark:|
+|smb_username|:white_check_mark:|
 
 Host location of shared folder should be specified using `host` key,
 guest location by using `guest` key.
