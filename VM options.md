@@ -1,23 +1,23 @@
-|Vagrant|DotVm|
-|-------|:---:|
-|boot_timeout|:white_check_mark:|
-|box|:white_check_mark:|
-|box_check_update|:white_check_mark:|
-|box_download_checksum|:white_check_mark:|
-|box_download_checksum_type|:white_check_mark:|
-|box_download_client_cert|:white_check_mark:|
-|box_download_ca_cert|:white_check_mark:|
-|box_download_ca_path|:white_check_mark:|
-|box_download_insecure|:white_check_mark:|
-|box_download_location_trusted|:white_check_mark:|
-|box_url|:white_check_mark:|
-|box_version|:white_check_mark:|
-|communicator|:white_check_mark:|
-|graceful_halt_timeout|:white_check_mark:|
-|guest|:white_check_mark:|
-|hostname|:white_check_mark: under `name` option|
-|post_up_message|:white_check_mark:|
-|usable_port_range|:x:|
+|Vagrant|DotVm|Remarks|
+|-------|:---:|-------|
+|boot_timeout|:white_check_mark:||
+|box|:white_check_mark:||
+|box_check_update|:white_check_mark:||
+|box_download_checksum|:white_check_mark:||
+|box_download_checksum_type|:white_check_mark:||
+|box_download_client_cert|:white_check_mark:||
+|box_download_ca_cert|:white_check_mark:||
+|box_download_ca_path|:white_check_mark:||
+|box_download_insecure|:white_check_mark:||
+|box_download_location_trusted|:white_check_mark:||
+|box_url|:white_check_mark:||
+|box_version|:white_check_mark:||
+|communicator|:white_check_mark:||
+|graceful_halt_timeout|:white_check_mark:||
+|guest|:white_check_mark:||
+|hostname|:white_check_mark:|under `name` option|
+|post_up_message|:white_check_mark:||
+|usable_port_range|:x:||
 
 Example:
 ```yaml
