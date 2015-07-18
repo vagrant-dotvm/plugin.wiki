@@ -19,7 +19,7 @@
 |name|:white_check_mark:|
 |powershell_args|:white_check_mark:|
 
-## Puppet provision
+## Puppet apply provision
 
 |Vagrant|DotVm|
 |-------|:---:|
@@ -37,7 +37,18 @@
 |temp_dir|:white_check_mark:|
 |working_directory|:white_check_mark:|
 
-At the moment `file`, `shell` and `puppet` provisioning are supported.
+## Puppet server provision
+
+|Vagrant|DotVm|
+|-------|:---:|
+|client_cert_path|:white_check_mark:|
+|client_private_key_path|:white_check_mark:|
+|facter|:white_check_mark:|
+|options|:white_check_mark:|
+|puppet_node|:white_check_mark:|
+|puppet_server|:white_check_mark:|
+
+At the moment `file`, `shell`, `puppet` and `puppet_server` provisioning are supported.
 
 Example:
 ```yaml
