@@ -2,8 +2,8 @@
 
 |Vagrant|DotVm|
 |-------|-----|
-|source|source|
-|destination|destination|
+|source|:white_check_mark:|
+|destination|:white_check_mark:|
 
 ## Shell provision
 
