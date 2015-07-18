@@ -23,14 +23,14 @@
 
 |Vagrant|DotVm|
 |-------|:---:|
-|binary_path|:x:|
+|binary_path|:white_check_mark:|
 |facter|:x:|
-|hiera_config_path|:x:|
+|hiera_config_path|:white_check_mark:|
 |manifest_file|:white_check_mark:|
 |manifests_path|:white_check_mark:|
 |module_path|:white_check_mark:|
-|environment|:x:|
-|environment_path|:x:|
+|environment|:white_check_mark:|
+|environment_path|:white_check_mark:|
 |options|:x:|
 |synced_folder_type|:x:|
 |synced_folder_args|:x:|
