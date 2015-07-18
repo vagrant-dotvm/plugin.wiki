@@ -1,3 +1,19 @@
+|Vagrant|DotVm|
+|-------|:---:|
+|guest|:white_check_mark:|
+|guest_ip|:x:|
+|host|:white_check_mark:|
+|host_ip|:x:|
+|protocol|:white_check_mark:|
+|auto_correct|:x:|
+|type|:white_check_mark:|
+|ip|:white_check_mark:|
+|netmask|:white_check_mark: you can use `mask` or `netmask`|
+|auto_config|:x:|
+|bridge|:white_check_mark:|
+
+Network identifier is passed by parameter `net`.
+
 ## Private networking
 To configure private networking you need to use `private_network` net.
 You can also use shorter alias `private` to do the same.
