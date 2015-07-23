@@ -11,6 +11,7 @@
 |netmask|:white_check_mark:|you can use `mask` or `netmask`|
 |auto_config|:white_check_mark:||
 |bridge|:white_check_mark:||
+|virtualbox__intnet|:white_check_mark:|you can use `virtualbox__intnet` or `interface`|
 
 Network identifier is passed by parameter `net`.
 
