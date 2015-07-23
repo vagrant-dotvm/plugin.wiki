@@ -80,7 +80,28 @@
 |log_level|:white_check_mark:|
 |pillar|:x:|
 
-At the moment `file`, `shell`, `puppet`, `puppet_server` and `salt` provisioning are supported.
+## CFEngine provision
+
+|Vagrant|DotVm|
+|-------|:---:|
+|am_policy_hub|:white_check_mark:|
+|extra_agent_args|:white_check_mark:|
+|classes|:white_check_mark:|
+|deb_repo_file|:white_check_mark:|
+|deb_repo_line|:white_check_mark:|
+|files_path|:white_check_mark:|
+|force_bootstrap|:white_check_mark:|
+|install|:white_check_mark:|
+|mode|:white_check_mark:|
+|policy_server_address|:white_check_mark:|
+|repo_gpg_key_url|:white_check_mark:|
+|repo_gpg_key_url|:white_check_mark:|
+|upload_path|:white_check_mark:|
+|yum_repo_file|:white_check_mark:|
+|yum_repo_url|:white_check_mark:|
+|package_name|:white_check_mark:|
+
+At the moment `file`, `shell`, `puppet`, `puppet_server`, `salt`, `cfengine` provisioning are supported.
 
 Example:
 ```yaml
