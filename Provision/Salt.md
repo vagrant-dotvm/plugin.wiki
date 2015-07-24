@@ -31,7 +31,12 @@
 |pillar|:x:|
 
 ### Example
-> TODO
+```yaml
+provision:
+  - type: salt
+    minion_config: "%project.host%/salt/minion"
+    run_highstate: true
+```
 
 ### Related documentation
 * https://docs.vagrantup.com/v2/provisioning/salt.html
