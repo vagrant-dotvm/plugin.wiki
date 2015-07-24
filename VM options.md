@@ -17,7 +17,7 @@
 |communicator|:white_check_mark:||
 |graceful_halt_timeout|:white_check_mark:||
 |guest|:white_check_mark:||
-|hostname|:white_check_mark:|under `name` option|
+|hostname|:white_check_mark:|under `name` or `hostname` option|
 |post_up_message|:white_check_mark:||
 |usable_port_range|:white_check_mark:|||
 
