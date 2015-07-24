@@ -31,9 +31,6 @@ machines:
     shared_folders:
       - host: ~/projects
         guest: /srv/www
-        disabled: false
-        create: false
-        type: null
 ```
 
 ### Related documentation
