@@ -1,4 +1,4 @@
-# Salt provision
+### List of options
 
 |Vagrant|DotVm|
 |-------|:---:|
@@ -29,3 +29,9 @@
 |colorize|:white_check_mark:|
 |log_level|:white_check_mark:|
 |pillar|:x:|
+
+### Example
+> TODO
+
+### Related documentation
+* https://docs.vagrantup.com/v2/provisioning/salt.html
