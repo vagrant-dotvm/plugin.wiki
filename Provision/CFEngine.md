@@ -1,4 +1,4 @@
-# CFEngine provision
+### List of options
 
 |Vagrant|DotVm|
 |-------|:---:|
@@ -18,3 +18,9 @@
 |yum_repo_file|:white_check_mark:|
 |yum_repo_url|:white_check_mark:|
 |package_name|:white_check_mark:|
+
+### Example
+> TODO
+
+### Related documentation
+* https://docs.vagrantup.com/v2/provisioning/cfengine.html
