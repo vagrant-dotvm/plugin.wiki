@@ -17,7 +17,12 @@
 |working_directory|:white_check_mark:|
 
 ### Example
-> TODO
+```yaml
+provision:
+  - type: puppet
+    manifests_path: "%project.host%/puppets"
+    manifest_file: "site.pp"
+```
 
 ### Related documentation
 * https://docs.vagrantup.com/v2/provisioning/puppet_apply.html
