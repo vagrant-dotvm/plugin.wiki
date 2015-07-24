@@ -1,3 +1,5 @@
+### List of options
+
 |Vagrant|DotVm|Remarks|
 |-------|:---:|-------|
 |boot_timeout|:white_check_mark:||
@@ -19,7 +21,7 @@
 |post_up_message|:white_check_mark:||
 |usable_port_range|:white_check_mark:|||
 
-Example:
+### Example
 ```yaml
 machines:
   - nick: machine1
@@ -38,5 +40,6 @@ machines:
     autostart: true
 ```
 
-Please refer to [Vagrant documentation](https://docs.vagrantup.com/v2/vagrantfile/machine_settings.html) to see meaning and possible values
-of above options.
+### Related documentation
+* https://docs.vagrantup.com/v2/vagrantfile/machine_settings.html
+
