@@ -1,4 +1,4 @@
-# Puppet apply provision
+### List of options
 
 |Vagrant|DotVm|
 |-------|:---:|
@@ -15,3 +15,9 @@
 |synced_folder_args|:white_check_mark:|
 |temp_dir|:white_check_mark:|
 |working_directory|:white_check_mark:|
+
+### Example
+> TODO
+
+### Related documentation
+* https://docs.vagrantup.com/v2/provisioning/puppet_apply.html
