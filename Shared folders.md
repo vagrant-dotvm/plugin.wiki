@@ -1,3 +1,5 @@
+### List of options
+
 |Vagrant|DotVm|
 |-------|:---:|
 |create|:white_check_mark:|
@@ -22,7 +24,7 @@
 Host location of shared folder should be specified using `host` key,
 guest location by using `guest` key.
 
-Example:
+### Example
 ```yaml
 machines:
   - nick: main
@@ -33,3 +35,6 @@ machines:
         create: false
         type: null
 ```
+
+### Related documentation
+* https://docs.vagrantup.com/v2/synced-folders/index.html
