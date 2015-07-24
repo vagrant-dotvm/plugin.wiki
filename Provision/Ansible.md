@@ -1,4 +1,4 @@
-# Ansible provision
+### List of options
 
 |Vagrant|DotVm|
 |-------|:---:|
@@ -19,3 +19,9 @@
 |raw_arguments|:white_check_mark:|
 |raw_ssh_args|:white_check_mark:|
 |host_key_checking|:white_check_mark:|
+
+### Example
+> TODO
+
+### Related documentation
+* https://docs.vagrantup.com/v2/provisioning/ansible.html
