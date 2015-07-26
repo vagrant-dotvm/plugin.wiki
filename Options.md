@@ -3,6 +3,7 @@
 * winrm
 * vagrant
 
+### Example
 ```yaml
 options:
   ssh:
@@ -25,3 +26,8 @@ machines:
     cpus: 1
     cpucap: 100
 ```
+
+### Related documentation
+* https://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html
+* https://docs.vagrantup.com/v2/vagrantfile/winrm_settings.html
+* https://docs.vagrantup.com/v2/vagrantfile/vagrant_settings.html
