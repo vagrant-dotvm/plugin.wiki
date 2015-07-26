@@ -7,7 +7,7 @@ Installing the 'vagrant-dotvm' plugin. This can take a few minutes...
 Installed the plugin 'vagrant-dotvm (0.14.0)'!
 ```
 
-It is recommended, especially for larger configurations, to install also `Group` plugin.
+It is recommended, especially for larger configurations, to install also `vagrant-group` plugin.
 
 ```
 $ vagrant plugin install vagrant-group
