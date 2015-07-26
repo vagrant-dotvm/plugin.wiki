@@ -12,4 +12,4 @@ machines:
 ```
 
 ### Related documentation
-* https://github.com/krzysztof-magosa/vagrant-group/blob/master/README.md
+* https://github.com/vagrant-group/vagrant-group/blob/master/README.md
