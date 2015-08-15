@@ -6,3 +6,4 @@
 * [Shared folders](Shared-folders)
 * [SSH Keys](SSH-Keys)
 * [VM Options](VM-Options)
+* [Variables](Variables)
