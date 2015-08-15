@@ -59,3 +59,13 @@ machines:
 $ export MEMORY=1024
 $ vagrant up example1
 ```
+
+## Referencing variables
+One variable can reference to another one.  
+
+### Example
+```yaml
+vars:
+  root_path: "/home/system"
+  www_path: "%local.root_path%/www"
+```
