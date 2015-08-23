@@ -1,31 +1,11 @@
-DotVm support few types of variables:
-* local
-* global
-* environment
-
-## Local variables
-Local variables are stored within project configuration and are accessible
-only in particular configuration file.
-
-### Example
-```yaml
-vars:
-  memory: "1024"
-
-machines:
-  - nick: example1
-    name: example1
-    box: "chef/centos-7.0"
-    memory: "%local.memory%"
-  - nick: example2
-    name: example2
-    box: "chef/centos-7.0"
-    memory: "%local.memory%"
-```
+DotVm supports variables in configuration files.
+You can declare global-wide and project-wide variables.
+DotVm gives you also access to environment variables
+and to virtual environments related to DotVm project.
 
 ## Global variables
-Global variables are configured in `config/globals/*.yaml` files.
-You can use these variables in all project configuration files.
+Global variables are configured in `variables/*.yaml` files.
+You can use these variables in configuration files within all projects.
 
 ### Example
 globals/variables.yaml
@@ -33,13 +13,12 @@ globals/variables.yaml
 memory: "1024"
 ```
 
-projects/example.yaml
+projects/example/machines/example.yaml
 ```yaml
-machines:
-  - nick: example1
-    name: example1
-    box: "chef/centos-7.0"
-    memory: "%global.memory%"
+- nick: example1
+  name: example1
+  box: "chef/centos-7.0"
+  memory: "%global.memory%"
 ```
 
 ## Environment variables
@@ -48,11 +27,10 @@ You can use them by inserting `%env.VARIABLE_NAME%` in your configuration.
 
 ### Example
 ```yaml
-machines:
-  - nick: example1
-    name: example1
-    box: "chef/centos-7.0"
-    memory: "%env.MEMORY%"
+- nick: example1
+  name: example1
+  box: "chef/centos-7.0"
+  memory: "%env.MEMORY%"
 ```
 
 ```yaml
@@ -60,12 +38,10 @@ $ export MEMORY=1024
 $ vagrant up example1
 ```
 
-## Referencing variables
-One variable can reference to another one.  
+## Virtual DotVm variables
+DotVm generates some variables to make your life easier:
+* host.project_dir
+* host.files_dir
+* guest.project_dir
+* guest.files_dir
 
-### Example
-```yaml
-vars:
-  root_path: "/home/system"
-  www_path: "%local.root_path%/www"
-```
