@@ -1,5 +1,5 @@
 `Vagrant` provides ability to change its behaviour by setting global options.
-In `DotVm` You can pass these options using `options` hash as in below example.
+In `DotVm` You can pass these options using yaml files in `options` directory.
 Remember that these settings are used for all machines defined in configuration.
 Setting the same options multiple times from different YAML files gives undefined behaviour.
 
@@ -9,27 +9,29 @@ Setting the same options multiple times from different YAML files gives undefine
 * vagrant
 
 ### Example
+options/something.yaml:
 ```yaml
-options:
-  ssh:
-    - name: forward_x11
-      value: true
+ssh:
+  - name: forward_x11
+    value: true
 
-  winrm:
-    - name: username
-      value: vagrant
+winrm:
+  - name: username
+    value: vagrant
 
-  vagrant:
-    - name: host
-      value: linux
+vagrant:
+  - name: host
+    value: linux
+```
 
-machines:
-  - nick: machine1
-    name: machine1.example.com
-    box: chef/centos-7.0
-    memory: 1024
-    cpus: 1
-    cpucap: 100
+projects/some-project/machines/machine1.yaml:
+```yaml
+- nick: machine1
+  name: machine1.example.com
+  box: chef/centos-7.0
+  memory: 1024
+  cpus: 1
+  cpucap: 100
 ```
 
 ### Related documentation

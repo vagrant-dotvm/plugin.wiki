@@ -23,26 +23,24 @@ You can also use shorter alias `private` to do the same.
 
 Example:
 ```yaml
-machines:
-  - nick: main
-    networks:
-      - net: private_network
-        type: static
-        ip: 192.168.56.100
-        mask: 255.255.255.0
-        interface: "intnet0"
+- nick: main
+  networks:
+    - net: private_network
+      type: static
+      ip: 192.168.56.100
+      mask: 255.255.255.0
+      interface: "intnet0"
 ```
 
 ### DHCP
 
 Example:
 ```yaml
-machines:
-  - nick: main
-    networks:
-      - net: private_network
-        type: dhcp
-        interface: "intnet0"
+- nick: main
+  networks:
+    - net: private_network
+      type: dhcp
+      interface: "intnet0"
 ```
 
 ## Public networking
@@ -54,26 +52,24 @@ You need also to specify network interface it will be bridged to.
 
 Example:
 ```yaml
-machines:
-  - nick: main
-    networks:
-      - net: public_network
-        type: static
-        ip: 192.168.56.100
-        mask: 255.255.255.0
-        bridge: "en0: Wi-Fi (AirPort)"
+- nick: main
+  networks:
+    - net: public_network
+      type: static
+      ip: 192.168.56.100
+      mask: 255.255.255.0
+      bridge: "en0: Wi-Fi (AirPort)"
 ```
 
 ### DHCP
 
 Example:
 ```yaml
-machines:
-  - nick: main
-    networks:
-      - net: public_network
-        type: dhcp
-        bridge: "en0: Wi-Fi (AirPort)"
+- nick: main
+  networks:
+    - net: public_network
+      type: dhcp
+      bridge: "en0: Wi-Fi (AirPort)"
 ```
 
 ## Port forwarding
@@ -82,10 +78,9 @@ You can also use alias `port` to do the same.
 
 Example:
 ```yaml
-machines:
-  - nick: main
-    networks:
-      - net: forwarded_port
-        guest: 80
-        host: 1080
+- nick: main
+  networks:
+    - net: forwarded_port
+      guest: 80
+      host: 1080
 ```

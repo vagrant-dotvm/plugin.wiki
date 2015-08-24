@@ -9,7 +9,7 @@
 ```yaml
 provision:
   - type: file
-    source: "%project.host%/settings.ini"
+    source: "%host.project_dir%/settings.ini"
     destination: "/home/vagrant/settings.ini"
 ```
 

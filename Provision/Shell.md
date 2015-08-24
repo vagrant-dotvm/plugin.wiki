@@ -22,7 +22,7 @@ provision:
 ```yaml
 provision:
   - type: shell
-    path: "%project.host%/provisioner.sh"
+    path: "%host.project_dir%/provisioner.sh"
 ```
 
 ### Related documentation

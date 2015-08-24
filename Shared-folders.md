@@ -26,11 +26,10 @@ guest location by using `guest` key.
 
 ### Example
 ```yaml
-machines:
-  - nick: main
-    shared_folders:
-      - host: ~/projects
-        guest: /srv/www
+- nick: main
+  shared_folders:
+    - host: ~/projects
+      guest: /srv/www
 ```
 
 ### Related documentation

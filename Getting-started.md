@@ -23,8 +23,7 @@ Let's begin with Vagrantfile:
 require 'vagrant-dotvm'
 
 Vagrant.configure(2) do |config|
-  config_path = File.dirname(File.expand_path(__FILE__)) + "/config"
-  dotvm = VagrantPlugins::Dotvm::Dotvm.new config_path
+  dotvm = VagrantPlugins::Dotvm::Dotvm.new __dir__
   dotvm.inject(config)
 end
 ```
@@ -37,8 +36,8 @@ hardcoded directory.
 require 'vagrant-dotvm'
 
 Vagrant.configure(2) do |config|
-  config_path = File.expand_path("~/.dotvm/config")
-  dotvm = VagrantPlugins::Dotvm::Dotvm.new config_path
+  path = File.expand_path("~/.dotvm/config")
+  dotvm = VagrantPlugins::Dotvm::Dotvm.new path
   dotvm.inject(config)
 end
 ```
@@ -51,18 +50,18 @@ Under configuration directory you need to create directory `projects` where you 
 your projects. Each project has its own directory there where you will store all files related to this
 specific project.
 
-Example structure conaining two projects, each one has 3 separate files for each role of VMs.
+Example structure:
 ```text
 .
 ├── Vagrantfile
-└── config
-    └── projects
-        ├── project-a
-        │   ├── caches.yaml
-        │   ├── databases.yaml
-        │   └── webservers.yaml
-        └── project-b
-            ├── caches.yaml
-            ├── databases.yaml
-            └── webservers.yaml
+└── projects
+    └── example-box
+        ├── README.md
+        ├── files
+        │   └── provision
+        │       └── bootstrap.sh
+        ├── machines
+        │   └── example-box.yaml
+        └── variables
+            └── variables.yaml
 ```

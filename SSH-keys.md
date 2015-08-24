@@ -4,11 +4,10 @@ You can authorize key from specified file or hardcoded as a string in YAML file.
 
 Example:
 ```yaml
-machine:
-  - nick: main
-    authorized_keys:
-      - type: file
-        path: "~/.ssh/id_rsa.pub"
-      - type: static
-        key: "ssh-rsa fakeSSHpubKEY km@laptop"
+- nick: main
+  authorized_keys:
+    - type: file
+      path: "~/.ssh/id_rsa.pub"
+    - type: static
+      key: "ssh-rsa fakeSSHpubKEY km@laptop"
 ```

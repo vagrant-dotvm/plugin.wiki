@@ -20,7 +20,7 @@
 ```yaml
 provision:
   - type: puppet
-    manifests_path: "%project.host%/puppets"
+    manifests_path: "%host.project_dir%/puppets"
     manifest_file: "site.pp"
 ```
 

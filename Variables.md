@@ -44,4 +44,3 @@ DotVm generates some variables to make your life easier:
 * host.files_dir
 * guest.project_dir
 * guest.files_dir
-

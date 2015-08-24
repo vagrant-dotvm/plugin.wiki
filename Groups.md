@@ -4,11 +4,10 @@ operations like `up`, `halt`, `provision`, `destroy` on specific group of VMs.
 
 ### Example
 ```yaml
-machines:
-  - nick: machine1
-    groups:
-      - webservers
-      - main
+- nick: machine1
+  groups:
+    - webservers
+    - main
 ```
 
 ### Related documentation

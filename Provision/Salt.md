@@ -34,7 +34,7 @@
 ```yaml
 provision:
   - type: salt
-    minion_config: "%project.host%/salt/minion"
+    minion_config: "%host.project_dir%/salt/minion"
     run_highstate: true
 ```
 
