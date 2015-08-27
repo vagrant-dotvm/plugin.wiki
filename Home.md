@@ -1,5 +1,4 @@
 * [Getting Started](Getting-Started)
-* [Configuration layout](Configuration-layout)
 * [Options](Options)
 * [Groups](Groups)
 * [Networking](Networking)
