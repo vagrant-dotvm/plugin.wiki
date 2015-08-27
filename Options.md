@@ -24,16 +24,6 @@ vagrant:
     value: linux
 ```
 
-projects/some-project/machines/machine1.yaml:
-```yaml
-- nick: machine1
-  name: machine1.example.com
-  box: chef/centos-7.0
-  memory: 1024
-  cpus: 1
-  cpucap: 100
-```
-
 ### Related documentation
 * https://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html
 * https://docs.vagrantup.com/v2/vagrantfile/winrm_settings.html
