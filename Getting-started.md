@@ -37,3 +37,6 @@ Vagrant.configure(2) do |config|
   dotvm.inject(config)
 end
 ```
+
+# Example configuration
+You can see example configurations [here](https://github.com/vagrant-dotvm/examples).
