@@ -15,8 +15,10 @@ $ vagrant plugin install vagrant-group # recommended
 │   └── main
 │       ├── machines
 │       │   └── main.yaml
-│       └── variables
-│           └── hosts.yaml
+│       ├── variables
+│       │   └── main.yaml
+│       └── files
+│           └── default.pp
 └── variables
     ├── directories.yaml
     └── parameters.yaml
